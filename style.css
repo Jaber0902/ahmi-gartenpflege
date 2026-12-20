@@ -227,3 +227,11 @@ footer a:first-child { margin-left: 0; }
   .site-header nav a { font-size: .9rem; }
   .site-header .nav-cta { display: none; }
 }
+
+/* Arbeitszeiten */
+.hours { max-width: 360px; margin: 28px auto 0; padding: 18px 22px; border-radius: 14px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); text-align: left; }
+.hours h3 { margin: 0 0 10px; font-size: 1.05rem; color: #fff; }
+.hours dl { margin: 0; }
+.hours dl div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid rgba(255,255,255,.14); color: #e9f1e6; font-size: .98rem; }
+.hours dt { font-weight: 600; }
+.hours dd { margin: 0; text-align: right; }
