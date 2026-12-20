@@ -44,6 +44,9 @@ a { color: var(--green-700); }
   font-family: var(--serif); font-size: 1.25rem; font-weight: 700;
   color: var(--green-900); text-decoration: none; white-space: nowrap;
 }
+.btn-wa { background: #1f9d55; color: #fff; }
+.btn-wa:hover { background: #17803f; }
+.wa-icon { flex: none; }
 .nav-cta { white-space: nowrap; }
 .brand img { width: 44px; height: 44px; border-radius: 8px; }
 .brand span { display: flex; flex-direction: column; line-height: 1.05; }
@@ -183,7 +186,8 @@ footer a:first-child { margin-left: 0; }
     padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
     background: rgba(250, 247, 240, 0.96); border-top: 1px solid rgba(31,58,43,.15);
   }
-  .call-bar a { flex: 1; text-align: center; }
+  .call-bar { gap: 10px; }
+  .call-bar a { flex: 1; text-align: center; padding: 13px 10px; }
   body { padding-bottom: 70px; }
 }
 @media (prefers-reduced-motion: reduce) {
