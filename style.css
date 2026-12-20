@@ -235,3 +235,8 @@ footer a:first-child { margin-left: 0; }
 .hours dl div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid rgba(255,255,255,.14); color: #e9f1e6; font-size: .98rem; }
 .hours dt { font-weight: 600; }
 .hours dd { margin: 0; text-align: right; }
+
+/* Anker-Sprünge: Abschnitt beginnt direkt unter der festen Kopfleiste */
+section[id] { scroll-margin-top: 0; }
+html { scroll-padding-top: 0; }
+@media (max-width: 720px) { section[id] { scroll-margin-top: 54px; } .brand { flex-direction: row-reverse; } .brand span { text-align: right; align-items: flex-end; } }
