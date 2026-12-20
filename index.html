@@ -5,14 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ahmi Gartenpflege – Gärtner in Braunschweig und Umgebung</title>
   <meta name="description" content="Ahmi Gartenpflege: Rasenpflege, Heckenschnitt, Baumpflege, Baumfällung und Gartengestaltung in Braunschweig, Cremlingen und Umgebung. Jetzt unverbindlich anfragen.">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Ahmi Gartenpflege – Gärtner in Braunschweig und Umgebung">
+  <meta property="og:image" content="https://ahmi-gartenpflege.de/images/mulchbeet.jpg">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LandscapingBusiness",
     "name": "Ahmi Gartenpflege",
-    "url": "https://www.ahmi-gartenpflege.de",
+    "url": "https://ahmi-gartenpflege.de",
+    "logo": "https://ahmi-gartenpflege.de/logo.png",
+    "image": "https://ahmi-gartenpflege.de/images/mulchbeet.jpg",
     "telephone": "+491734634079",
     "email": "info@ahmi-gartenpflege.de",
     "description": "Gartenpflege, Rasenpflege, Heckenschnitt, Baumpflege und Gartengestaltung in Braunschweig und Umgebung.",
@@ -29,8 +36,8 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Ahmi Gartenpflege – Startseite">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#2f5d3f"/><path d="M32 50V28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M32 30C32 18 22 14 14 14c0 10 6 17 18 16z" fill="#8fc08f"/><path d="M32 36c0-9 8-13 18-13 0 9-6 15-18 13z" fill="#f0b45a"/></svg>
-      Ahmi Gartenpflege
+      <img src="icon-192.png" width="44" height="44" alt="">
+      <span>Ahmi <small>Gartenpflege</small></span>
     </a>
     <nav aria-label="Hauptnavigation">
       <a href="#leistungen">Leistungen</a>
@@ -44,23 +51,19 @@
 
 <main id="top">
   <div class="hero">
-    <svg class="hero-art" viewBox="0 0 560 360" fill="none" aria-hidden="true">
-      <circle cx="430" cy="110" r="70" fill="#d98e2b" opacity=".35"/>
-      <path d="M0 360V250c60-40 120-40 180 0s120 40 180 0 130-30 200 10v100z" fill="#4d8a58" opacity=".55"/>
-      <path d="M0 360V290c70-35 130-30 200 5s130 25 200-10 110-10 160 15v60z" fill="#8fc08f" opacity=".5"/>
-      <rect x="342" y="170" width="14" height="120" rx="6" fill="#1f3a2b" opacity=".7"/>
-      <circle cx="349" cy="150" r="52" fill="#1f3a2b" opacity=".7"/>
-      <circle cx="318" cy="180" r="34" fill="#2f5d3f" opacity=".8"/>
-      <circle cx="384" cy="178" r="36" fill="#2f5d3f" opacity=".8"/>
-    </svg>
-    <div class="wrap">
-      <span class="eyebrow">Braunschweig · Cremlingen · Umgebung</span>
-      <h1>Ein gepflegter Garten, ohne dass Sie selbst Hand anlegen müssen.</h1>
-      <p>Von der regelmäßigen Rasenpflege bis zur Baumfällung: Ahmi Gartenpflege kümmert sich zuverlässig um Ihren Garten und Ihre Außenanlagen.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="tel:+491734634079">📞 Jetzt anrufen</a>
-        <a class="btn btn-ghost" href="mailto:info@ahmi-gartenpflege.de?subject=Anfrage%20Gartenpflege">Angebot per E-Mail</a>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">Braunschweig · Cremlingen · Umgebung</span>
+        <h1>Ein gepflegter Garten, ohne dass Sie selbst Hand anlegen müssen.</h1>
+        <p>Von der regelmäßigen Rasenpflege bis zur Baumfällung: Ahmi Gartenpflege kümmert sich zuverlässig um Ihren Garten und Ihre Außenanlagen.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+491734634079">📞 Jetzt anrufen</a>
+          <a class="btn btn-ghost" href="mailto:info@ahmi-gartenpflege.de?subject=Anfrage%20Gartenpflege">Angebot per E-Mail</a>
+        </div>
       </div>
+      <figure class="hero-photo">
+        <img src="images/mulchbeet.jpg" width="1500" height="1126" fetchpriority="high" alt="Gärtner steht neben einem frisch gemulchten Beet mit Randsteinen">
+      </figure>
     </div>
     <div class="hero-wave" aria-hidden="true">
       <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30C240 70 480 0 720 30s480 40 720 0V60H0z" fill="#faf7f0"/></svg>
@@ -100,16 +103,36 @@
           <figcaption>Gartenpflege und Rückschnitt</figcaption>
         </figure>
         <figure>
-          <img src="images/baumpflege.jpg" width="828" height="1100" loading="lazy" alt="Baumpfleger mit Helm und Sicherungsgurt arbeitet in einer Baumkrone">
-          <figcaption>Baumpflege mit Sicherung</figcaption>
+          <img src="images/hecke-leiter.jpg" width="825" height="1100" loading="lazy" alt="Gärtner schneidet eine hohe Hecke von der Leiter aus">
+          <figcaption>Heckenschnitt</figcaption>
         </figure>
         <figure>
           <img src="images/garten-terrasse.jpg" width="825" height="1100" loading="lazy" alt="Gepflegter Garten mit Rasen, Trittplatten und Terrasse mit Sitzgruppe">
           <figcaption>Gepflegter Garten</figcaption>
         </figure>
-        <figure class="wide">
+        <figure>
+          <img src="images/beet-bepflanzt.jpg" width="1100" height="826" loading="lazy" alt="Frisch bepflanztes Beet, dahinter kniet ein Gärtner">
+          <figcaption>Neues Beet bepflanzt</figcaption>
+        </figure>
+        <figure>
+          <img src="images/baumpflege.jpg" width="828" height="1100" loading="lazy" alt="Baumpfleger mit Helm und Sicherungsgurt arbeitet in einer Baumkrone">
+          <figcaption>Baumpflege mit Sicherung</figcaption>
+        </figure>
+        <figure>
+          <img src="images/hecke-teich.jpg" width="1100" height="826" loading="lazy" alt="Gärtner schneidet auf einer Leiter eine Hecke in einem Garten mit Teich">
+          <figcaption>Heckenpflege im Garten</figcaption>
+        </figure>
+        <figure>
           <img src="images/heckenschnitt.jpg" width="1400" height="1050" loading="lazy" alt="Sauber geschnittene, dichte Hecke an einem Eckhaus">
-          <figcaption>Heckenschnitt</figcaption>
+          <figcaption>Saubere Hecke</figcaption>
+        </figure>
+        <figure>
+          <img src="images/mulch-rasen.jpg" width="1100" height="826" loading="lazy" alt="Gemulchte Beete entlang eines Weges und eines Rasens">
+          <figcaption>Mulchen und Rasenkanten</figcaption>
+        </figure>
+        <figure>
+          <img src="images/gartenbank.jpg" width="1100" height="619" loading="lazy" alt="Gärtner neben einer Holzbank auf einem kleinen Sitzplatz im Garten">
+          <figcaption>Sitzplatz im Garten</figcaption>
         </figure>
       </div>
     </div>
@@ -157,7 +180,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year">2026</span> Ahmi Gartenpflege</span>
+    <span class="foot-brand"><img src="icon-192.png" width="28" height="28" alt=""> © <span id="year">2026</span> Ahmi Gartenpflege</span>
     <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
