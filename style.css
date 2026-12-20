@@ -219,3 +219,11 @@ footer a:first-child { margin-left: 0; }
   .hero-photo img { aspect-ratio: 16 / 10; border-width: 4px; border-radius: 16px; }
   .hero-wave svg { height: 36px; }
 }
+
+/* Handy: Menüleiste unter dem Logo */
+@media (max-width: 720px) {
+  .site-header .wrap { flex-wrap: wrap; row-gap: 0; padding-bottom: 8px; }
+  .site-header nav { display: flex; width: 100%; justify-content: flex-end; gap: 18px; padding: 4px 0 2px; }
+  .site-header nav a { font-size: .9rem; }
+  .site-header .nav-cta { display: none; }
+}
