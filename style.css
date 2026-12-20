@@ -261,26 +261,14 @@ html { scroll-padding-top: 0; }
   .hero-text > *, .hero-photo { animation: none; }
 }
 
-/* Tab-Leiste (nur Handy) */
-.tabbar { display: none; }
+/* Handy: einfache, große Bedienung */
 @media (max-width: 720px) {
-  .call-bar { display: none; }
-  .site-header nav:not(.tabbar) { display: none; }
-  .site-header .wrap { padding-bottom: 14px; }
-  .tabbar {
-    display: flex; position: fixed; left: 10px; right: 10px; z-index: 30;
-    bottom: calc(10px + env(safe-area-inset-bottom));
-    background: rgba(255,255,255,.92); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-    border: 1px solid rgba(31,58,43,.1); border-radius: 22px;
-    box-shadow: 0 10px 30px rgba(18,33,24,.22); padding: 6px;
-  }
-  .tabbar a {
-    flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;
-    padding: 7px 2px; border-radius: 16px; text-decoration: none;
-    color: var(--green-700); font: 600 .66rem var(--sans); transition: background-color .2s, color .2s, transform .15s;
-  }
-  .tabbar a.active { background: var(--green-100); color: var(--green-900); }
-  .tabbar .tab-wa { color: #1f9d55; }
-  body { padding-bottom: 96px; }
-  section[id] { scroll-margin-top: 20px; }
+  .site-header .wrap { padding-bottom: 8px; }
+  .site-header nav { display: flex; width: 100%; justify-content: space-between; gap: 6px; padding: 6px 0 2px; }
+  .site-header nav a { font-size: 1.02rem; font-weight: 600; padding: 8px 4px; }
+  .site-header .nav-cta { display: none; }
+  .call-bar { display: flex; gap: 12px; padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
+  .call-bar a { flex: 1; justify-content: center; padding: 16px 10px; font-size: 1.15rem; font-weight: 700; border-radius: 14px; min-height: 56px; }
+  body { padding-bottom: 92px; }
+  section[id] { scroll-margin-top: 80px; }
 }
